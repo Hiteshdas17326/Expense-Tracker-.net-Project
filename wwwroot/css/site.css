@@ -1,0 +1,760 @@
+html {
+    font-size: 14px;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+html {
+    position: relative;
+    min-height: 100%;
+    font-family: "Inter";
+}
+
+*:not(.fa-solid):not(.fa):not(.e-icons) {
+    font-family: "Inter"
+}
+
+body {
+    margin-bottom: 60px;
+    background-color: #12161d;
+    color: #fff;
+    /*overflow: hidden;*/
+
+}
+
+/* ---- Global text color for dark background ---- */
+body {
+    color: #ffffff; /* default white text */
+    background-color: #0d0f12; /* optional, deep dark background */
+}
+
+.e-bigger {
+    font-size: x-large;
+}
+
+.main-content {
+    margin-left: 290px;
+    /*overflow-y: auto;*/
+    height: 92vh;
+}
+
+
+/*BreadCrumb*/
+.e-breadcrumb a, .e-breadcrumb a:hover {
+    text-decoration: none !important;
+    color: inherit !important;
+}
+
+/*Button*/
+.btn:focus, .btn:active {
+    outline: none !important;
+    box-shadow: none;
+}
+
+/*Hyperlink*/
+.no-a-decoration, .no-a-decoration:hover {
+    text-decoration: none;
+    color: inherit;
+}
+
+/*Grid*/
+.e-grid {
+    border: 0;
+    border-radius: 5px;
+}
+
+    .e-grid .e-gridcontent, .e-grid .e-table {
+        background-color: #1a222b;
+    }
+
+    .e-grid .e-gridheader {
+        border: 5px;
+        border-top-left-radius: 5px;
+        border-top-right-radius: 5px;
+        padding: 10px;
+        background-color: #222b33;
+    }
+
+        .e-grid .e-gridheader .e-headercell {
+            background-color: #222b33;
+        }
+
+    .e-grid .e-gridpager {
+        background-color: #1a222b;
+    }
+
+    .e-grid .e-pagercontainer {
+        border: none;
+        background-color: #1a222b;
+    }
+
+    .e-grid .e-content table {
+        padding: 0px 10px;
+    }
+
+.e-pagercontainer .e-icons {
+    background-color: #1a222b;
+    border: none !important;
+}
+
+.e-pager .e-numericitem {
+    color: #adb5bd;
+    background-color: #1a222b;
+    padding: 15px !important;
+}
+
+    .e-pager .e-numericitem:not(.e-currentitem) {
+        border: none !important;
+    }
+
+    .e-pager .e-numericitem:hover {
+        color: #fff;
+    }
+
+    .e-pager .e-numericitem.e-currentitem {
+        color: #fff;
+        border: none !important;
+        background-color: #31373d;
+    }
+
+.e-pager div.e-icons:not(.e-disable) {
+    color: #fff;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.e-grid .e-pager {
+    padding: 10px;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+/*Logo*/
+.logo-wrapper {
+    height: 70px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.app-logo {
+    padding: 10px 10px;
+}
+
+/*Menu*/
+#menu {
+    width: 100% !important;
+    background-color: inherit;
+    /*overflow: hidden;*/
+}
+
+    #menu .e-menu-item:not(.e-separator) {
+        height: 50px;
+        border-radius: 4px;
+    }
+
+    #menu .e-menu-item {
+        box-sizing: border-box;
+    }
+
+        #menu .e-menu-item a {
+            width: 100%;
+            color: rgb(171, 163, 152);
+            font-weight: 300;
+            padding: 7px 5px;
+            box-sizing: border-box;
+        }
+
+    #menu .e-anchor-wrap {
+        display: inline-block;
+    }
+
+    #menu .e-menu-item .e-anchor-wrap span.e-menu-icon {
+        color: rgb(171, 163, 152);
+    }
+
+    #menu .e-menu-item.e-separator {
+        border: none;
+        margin: 5px 5px;
+        text-transform: uppercase;
+        font-weight: bold;
+        font-size: 13px;
+        color: #65da41;
+    }
+
+        #menu .e-menu-item.e-separator:not(:first-child) {
+            margin-top: 35px;
+        }
+
+
+
+/*Navbar*/
+nav.navbar {
+    background-color: rgba(18, 22, 29);
+}
+
+    nav.navbar i {
+        padding: 10px;
+        border-radius: 50%;
+        font-size: 1.2rem;
+        cursor: pointer;
+    }
+
+        nav.navbar i:hover, nav.navbar img:hover {
+            cursor: pointer;
+            background-color: #48545f14;
+            transform: scale(1.05) translateZ(0px);
+        }
+
+nav.navbar {
+    margin-left: 290px;
+}
+
+/*Profile Pic*/
+img.profile-pic {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+}
+
+.profile-wrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background-color: rgba(72, 84, 95, 0.12);
+    padding: 16px 20px;
+    border-radius: 12px;
+    cursor: pointer;
+    margin-bottom: 30px;
+}
+
+    .profile-wrapper .titles {
+        line-height: 1;
+    }
+
+/*Radio Button Group*/
+.e-btn-group.custom-rbt-group {
+    width: 100%;
+}
+
+    .e-btn-group.custom-rbt-group .e-btn {
+        width: 50%;
+    }
+
+.custom-rbt-group label.e-btn {
+    box-shadow: none !important;
+    border: 1px solid #fff;
+    background-color: rgb(34 43 51);
+    color: #fff;
+}
+
+/*.e-btn-group.custom-rbt-group input:checked + label.e-btn {
+    background-color: #fff;
+    color: #212b36;
+    border: 1px solid #fff;
+}
+*/
+/*SideBar*/
+#sidebar {
+    background-color: #12161d;
+    border-right: 1px dashed rgba(75,82,85,0.24);
+    padding: 10px 20px;
+    /*overflow: hidden;*/
+}
+
+    #sidebar .e-menu-wrapper {
+        width: 100%;
+        background-color: inherit;
+    }
+
+#sidebar-toggler {
+    padding: 10px;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+    #sidebar-toggler:hover {
+        cursor: pointer;
+        background-color: #48545f14;
+        transform: scale(1.05) translateZ(0px);
+    }
+
+#sidebar.e-close {
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+    #sidebar.e-close .app-logo {
+        display: none;
+    }
+
+    #sidebar.e-close .e-anchor-wrap, #sidebar.e-close .e-menu-item.e-menu-caret-icon {
+        font-size: 0px;
+    }
+
+    #sidebar.e-close .profile-wrapper .titles {
+        display: none !important;
+    }
+
+
+    #sidebar.e-open .e-anchor-wrap,
+    #sidebar.e-close .e-menu-icon, #sidebar.e-open .e-menu-icon {
+        visibility: visible;
+    }
+
+#sidebar.e-open .profile-wrapper .titles, #sidebar.e-open .app-logo {
+    display: flex;
+}
+
+#sidebar.e-sidebar.e-right.e-close {
+    visibility: visible;
+    transform: translateX(0%);
+}
+
+#sidebar.e-open #sidebar-toggler:before {
+    content: '\f100'
+}
+
+#sidebar.e-close #sidebar-toggler:before {
+    content: '\f101'
+}
+
+/*Widget*/
+.widget {
+    border-radius: 1rem;
+    background-color: #1a222b;
+}
+
+    .widget.summary > div:first-child {
+        background-color: #222b33;
+        padding: 1rem;
+        border-top-left-radius: 1rem;
+        border-bottom-left-radius: 1rem;
+    }
+
+        .widget.summary > div:first-child i {
+            font-weight: bold;
+        }
+
+    .widget.income > div:first-child {
+        color: #65da41;
+    }
+
+    .widget.expense > div:first-child {
+        color: #ff4e48;
+    }
+
+    .widget.balance > div:first-child {
+        color: #2aa1ff;
+    }
+
+    .widget.chart {
+        padding: 5px;
+    }
+
+
+/* ===============================
+   DARK THEME TEXT / TABLE OVERRIDE
+   =============================== */
+
+/* General text */
+body, p, span, div, td, th, li, label, input, select, textarea {
+    color: #ffffff !important;
+}
+
+/* Headings */
+/*h1, h2, h3, h4, h5, h6 {
+    color: #ffffff !important;
+}*/
+
+/* Links */
+/*a, a:hover, a:visited {
+    color: #0dcaf0 !important;*/ /* light cyan links */
+    /*text-decoration: none;
+}*/
+
+/*a, a:hover, a:visited {
+    color: #ffffff !important;*/ /* light cyan links */
+    /*text-decoration: none;
+}*/
+
+/* Tables */
+/*.table {
+    color: #ffffff !important;
+    background-color: #1a222b !important;
+    border-color: #2b2d31 !important;
+}
+
+    .table th {
+        color: #ffffff !important;
+        background-color: #222b33 !important;
+    }
+
+    .table td {
+        color: #f0f0f0 !important;
+    }*/
+
+/* Hover effect */
+/*.table-hover tbody tr:hover {
+    background-color: #2b2d31 !important;
+}*/
+
+/* Pagination */
+/*.pagination .page-link {
+    background-color: #1a222b;
+    color: #ffffff;
+    border-color: #2b2d31;
+}
+
+.pagination .page-item.active .page-link {
+    background-color: #0dcaf0;
+    border-color: #0dcaf0;
+    color: #000;
+}*/
+
+/* Icons before text (category name) */
+/*.category-name {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+    .category-name i {
+        color: #0dcaf0;*/ /* cyan accent icon color */
+    /*}*/
+
+/* Buttons */
+/*.btn, .btn:focus, .btn:active {
+    color: #fff !important;
+}
+
+.btn-primary {
+    background-color: #198754 !important;
+    border: none !important;
+}
+
+    .btn-primary:hover {
+        background-color: #157347 !important;
+    }
+
+.btn-outline-secondary {
+    color: #fff !important;
+    border-color: #6c757d !important;
+}
+
+    .btn-outline-secondary:hover {
+        background-color: #6c757d !important;
+    }
+
+.btn-outline-danger {
+    color: #ff4d4d !important;
+    border-color: #ff4d4d !important;
+}
+
+    .btn-outline-danger:hover {
+        background-color: #ff4d4d !important;
+        color: #fff !important;
+    }*/
+
+/* ===============================
+   Dark mode form field adjustments
+   =============================== */
+
+
+/* Placeholder color */
+/*::placeholder {
+    color: #b0b0b0 !important;*/ /* light gray placeholder */
+    /*opacity: 1;
+}*/
+
+/* When focused */
+/*input:focus,
+textarea:focus,
+select:focus,
+.form-control:focus {
+    background-color: #21262d !important;
+    color: #ffffff !important;
+    border-color: #0dcaf0 !important;*/ /* cyan border focus */
+    /*box-shadow: none !important;
+}*/
+
+/* Labels */
+/*label {
+    color: #ffffff !important;
+}*/
+
+/* Dropdown menu options */
+/*select option {
+    background-color: #1a1f25;
+    color: #ffffff;
+}*/
+
+ 
+
+
+/* Submit button (white by default) */
+/*button[type="submit"],
+.btn-submit {
+    background-color: #0dcaf0 !important;
+    color: #000 !important;
+    border: none !important;
+    font-weight: 600;
+}
+
+    button[type="submit"]:hover,
+    .btn-submit:hover {
+        background-color: #0bb2d9 !important;
+    }*/
+
+    /* ===============================
+   Dark Theme - Calendar / Datepicker
+   =============================== */
+
+.e-calendar .e-content td:hover span.e-day, .e-calendar .e-content td:focus span.e-day, .e-bigger.e-small .e-calendar .e-content td:hover span.e-day, .e-bigger.e-small .e-calendar .e-content td:focus span.e-day {
+    background-color: red;
+    border: 2px solid;
+    color: #212529;
+}
+    /* For standard <input type="date"> pickers (browser default) */
+    input[type="date"] {
+        background-color: #1a1f25 !important;
+        color: #ffffff !important;
+        border: 1px solid #2b2f35 !important;
+    }
+
+/* For Syncfusion EJ2 DatePicker popup */
+.e-datepicker,
+.e-calendar,
+.e-date-wrapper,
+.e-dlg-container,
+.e-popup,
+.e-calendar-container,
+.e-date-range-container {
+    background-color: #1a1f25 !important;
+    color: #ffffff !important;
+    border-color: #2b2f35 !important;
+}
+
+    /* Month / year header in popup */
+    .e-calendar .e-header,
+    .e-calendar .e-title {
+        background-color: #222b33 !important;
+        color: #ffffff !important;
+        border: none !important;
+    }
+
+    /* Day cells */
+    .e-calendar td.e-day,
+    .e-calendar td.e-today,
+    .e-calendar td.e-selected {
+        background-color: transparent !important;
+        color: #ffffff !important;
+    }
+
+    .e-calendar td.e-selected,
+    .e-calendar td.e-focused-date {
+        background-color: #0dcaf0 !important;
+        color: #000 !important;
+        border-radius: 50%;
+    }
+
+    /* Hover effect for date cells */
+    .e-calendar td.e-day:hover {
+        background-color: #2b2d31 !important;
+        color: #ffffff !important;
+        border-radius: 50%;
+    }
+
+    /* Today label */
+    .e-calendar .e-footer-container,
+    .e-calendar .e-footer {
+        background-color: #1a1f25 !important;
+        color: #ffffff !important;
+    }
+
+    /* Navigation arrows and icons */
+    .e-calendar .e-prev,
+    .e-calendar .e-next,
+    .e-calendar .e-icon,
+    .e-date-icon {
+        color: #ffffff !important;
+    }
+
+    /* Popup shadow blending */
+    .e-datepicker.e-popup,
+    .e-calendar.e-popup {
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.6) !important;
+    }
+
+/* Fix dropdown arrow & cross icons in dark theme */
+.e-input-group-icon,
+.e-clear-icon {
+    color: #ffffff !important;
+}
+
+/* Prevent white flash when calendar opens */
+.e-popup {
+    animation: none !important;
+}
+
+
+/* ===============================
+   DARK THEME FIX - DROPDOWN LISTS
+   =============================== */
+
+/* For normal <select> and option */
+select,
+.form-select {
+    background-color: #1a1f25 !important;
+    color: #ffffff !important;
+    border: 1px solid #2b2f35 !important;
+}
+
+    select option {
+        background-color: #1a1f25 !important;
+        color: #ffffff !important;
+    }
+
+/* For Syncfusion EJ2 DropdownList / ComboBox popup */
+.e-dropdownbase,
+.e-dropdownlist,
+.e-ddl,
+.e-input-group.e-ddl,
+.e-ddl.e-input-focus {
+    background-color: #1a1f25 !important;
+    color: #ffffff !important;
+    border-color: #2b2f35 !important;
+}
+
+    /* Dropdown popup panel itself */
+    .e-ddl.e-popup,
+    .e-dropdownbase.e-popup,
+    .e-ddl.e-popup .e-content,
+    .e-popup .e-content {
+        background-color: #1a1f25 !important;
+        color: #ffffff !important;
+        border: 1px solid #2b2f35 !important;
+    }
+
+    /* Dropdown items */
+    .e-dropdownbase .e-list-item {
+        background-color: #1a1f25 !important;
+        color: #ffffff !important;
+        padding: 8px 12px;
+        border: none !important;
+    }
+
+        /* Hover & focused item */
+        .e-dropdownbase .e-list-item.e-hover,
+        .e-dropdownbase .e-list-item.e-active {
+            background-color: #0dcaf0 !important;
+            color: #000 !important;
+            border-radius: 4px;
+        }
+
+    /* Placeholder / hint text */
+    .e-ddl .e-input::placeholder,
+    .e-input-group input::placeholder {
+        color: #aaaaaa !important;
+        opacity: 1;
+    }
+
+/* The dropdown arrow and clear icons */
+.e-input-group-icon,
+.e-clear-icon,
+.e-ddl-icon {
+    color: #ffffff !important;
+}
+
+/* Scrollbar inside dropdown popup */
+.e-dropdownbase .e-content::-webkit-scrollbar {
+    width: 6px;
+}
+
+.e-dropdownbase .e-content::-webkit-scrollbar-track {
+    background: #1a1f25;
+}
+
+.e-dropdownbase .e-content::-webkit-scrollbar-thumb {
+    background-color: #444;
+    border-radius: 10px;
+}
+
+    .e-dropdownbase .e-content::-webkit-scrollbar-thumb:hover {
+        background-color: #0dcaf0;
+    }
+
+/* ===============================
+   UNWRAP TEXT FOR HEADERS + CELLS
+   =============================== */
+
+/* Generic Bootstrap / HTML table fix */
+.table {
+    table-layout: auto !important; /* allow flexible column widths */
+    width: 100%;
+}
+
+    .table th,
+    .table td {
+        white-space: normal !important; /* allow wrapping */
+        word-wrap: break-word !important; /* break long text properly */
+        overflow: visible !important; /* no ellipsis */
+        text-overflow: unset !important;
+        vertical-align: middle;
+    }
+
+    /* Add spacing for better readability */
+    .table th,
+    .table td {
+        padding-top: 0.75rem;
+        padding-bottom: 0.75rem;
+        line-height: 1.4;
+    }
+
+    /* Keep headers bold and visible on dark mode */
+    .table th {
+        font-weight: 600;
+        color: #ffffff !important;
+        background-color: #222b33 !important;
+    }
+
+/* -------------------------------
+   For Syncfusion EJ2 Grids
+   ------------------------------- */
+.e-grid {
+    table-layout: auto !important;
+}
+
+    .e-grid .e-headercell,
+    .e-grid .e-rowcell {
+        white-space: normal !important;
+        word-wrap: break-word !important;
+        overflow: visible !important;
+        text-overflow: unset !important;
+        line-height: 1.4;
+    }
+
+        /* Header text alignment and readability */
+        .e-grid .e-headercell .e-headertext {
+            white-space: normal !important;
+            word-wrap: break-word !important;
+            line-height: 1.3;
+            text-align: left !important;
+            color: #ffffff !important;
+        }
+
+    /* Optional: increase row height slightly */
+    .e-grid .e-row {
+        height: auto !important;
+        min-height: 40px;
+    }
+
+    /* Optional: adjust column header padding */
+    .e-grid .e-headercell {
+        padding: 10px !important;
+    }
